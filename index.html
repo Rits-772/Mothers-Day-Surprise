@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Mother's Day 💖 A Special Gift For You</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="no-scroll">
+    <canvas id="bg-canvas"></canvas>
+
+    <div id="main-container">
+        
+        <!-- PHASE 1: INTERACTIVE HOOK -->
+        <section id="phase-hook" class="active-phase">
+            <div id="hook-1" class="hook-step">
+                <img src="https://media1.tenor.com/m/4ELCHnNVSqAAAAAC/cute-cha-pri.gif" class="hook-img" alt="Cute character">
+                <h2>Hey Mom...</h2>
+                <p>Can I ask you something?</p>
+                <button class="btn-primary" onclick="nextHook('hook-1', 'hook-2')">Yes, what is it?</button>
+            </div>
+            <div id="hook-2" class="hook-step hidden">
+                <img src="https://media.tenor.com/SFy5Za0DyMEAAAAi/erm-fingers.gif" class="hook-img" alt="Nervous">
+                <h2>Are you ready for your surprise?</h2>
+                <button class="btn-primary" onclick="startHero()">I'm ready!</button>
+            </div>
+        </section>
+
+        <!-- PHASE 2: HERO LANDING PAGE -->
+        <section id="phase-hero" class="hidden-phase">
+            <div class="hero-content">
+                <div class="badge reveal-hero">💐 Happy Mother's Day 💐</div>
+                <h1 class="hero-title reveal-hero" style="animation-delay: 0.2s;">To The Most <span>Beautiful</span><br>Woman In The World</h1>
+                <p class="hero-subtitle reveal-hero" style="animation-delay: 0.4s;">A Little Game Made With All My Love ❤️</p>
+                <div class="reveal-hero" style="animation-delay: 0.6s; margin-top: 2rem;">
+                    <button class="btn-secondary" onclick="nextPhase('phase-hero', 'phase-envelope')">Open Your Letter ✉️</button>
+                </div>
+            </div>
+            <div class="scroll-indicator"><span>↓</span></div>
+        </section>
+
+        <!-- PHASE 3: ENVELOPE & LETTER -->
+        <section id="phase-envelope" class="hidden-phase">
+            <div id="envelope-view">
+                <h2 class="section-title">For you, Mom...</h2>
+                <div class="envelope-wrapper" onclick="openEnvelope()">
+                    <div class="envelope">
+                        <div class="front flap"></div>
+                        <div class="front pocket"></div>
+                        <div class="letter-preview">
+                            <strong>To Mom,</strong><br>Click to open
+                        </div>
+                        <div class="wax-seal">M</div>
+                    </div>
+                </div>
+                <p style="margin-top: 3rem; color: var(--rose); font-family: var(--font-cursive); font-size: 1.5rem;">Tap the envelope to open</p>
+            </div>
+
+            <div id="letter-view" class="hidden">
+                <div class="letter-container">
+                    <div class="paper">
+                        <h2 class="letter-greeting">Dearest Mom,</h2>
+                        <p class="letter-body">
+                            If I could give you one thing in life, I'd give you the ability to see yourself through my eyes — only then would you truly realize how incredibly special you are.<br><br>
+                            You are the reason I believe in goodness. Your laughter is my favorite sound. Your unwavering support is my safe place. You carry the world on your shoulders yet always manage to make our home feel light and full of love.<br><br>
+                            Thank you for the sleepless nights you spent watching over me, and for the countless sacrifices you made that I never even realized. Thank you for turning the ordinary into the extraordinary, every single day.<br><br>
+                            No card, no gift, and no words will ever be enough. But I hope this little corner of the internet reminds you — today and always — that you are deeply, completely, unconditionally loved.
+                        </p>
+                        <p class="letter-sig">With all my love, always ❤️</p>
+                    </div>
+                    <div class="photo-collage">
+                        <h3>Our Scrapbook</h3>
+                        <div class="collage-grid">
+                            <!-- 8 staggered photos for a scrapbook look -->
+                            <div class="collage-img-box"><img src="VWP_Site/pics/image copy 4.png" alt="Memory" onerror="this.src='https://via.placeholder.com/200/fce4ec/e8537a?text=Mom+Memory'"></div>
+                            <div class="collage-img-box"><img src="VWP_Site/pics/image copy 5.png" alt="Memory" onerror="this.src='https://via.placeholder.com/200/fce4ec/e8537a?text=Mom+Memory'"></div>
+                            <div class="collage-img-box"><img src="VWP_Site/pics/image copy 6.png" alt="Memory" onerror="this.src='https://via.placeholder.com/200/fce4ec/e8537a?text=Mom+Memory'"></div>
+                            <div class="collage-img-box"><img src="VWP_Site/pics/image copy 7.png" alt="Memory" onerror="this.src='https://via.placeholder.com/200/fce4ec/e8537a?text=Mom+Memory'"></div>
+                            <div class="collage-img-box"><img src="VWP_Site/pics/image copy 8.png" alt="Memory" onerror="this.src='https://via.placeholder.com/200/fce4ec/e8537a?text=Mom+Memory'"></div>
+                            <div class="collage-img-box"><img src="VWP_Site/pics/image copy 9.png" alt="Memory" onerror="this.src='https://via.placeholder.com/200/fce4ec/e8537a?text=Mom+Memory'"></div>
+                            <div class="collage-img-box"><img src="VWP_Site/pics/image.png" alt="Memory" onerror="this.src='https://via.placeholder.com/200/fce4ec/e8537a?text=Mom+Memory'"></div>
+                            <div class="collage-img-box"><img src="VWP_Site/pics/image copy.png" alt="Memory" onerror="this.src='https://via.placeholder.com/200/fce4ec/e8537a?text=Mom+Memory'"></div>
+                        </div>
+                    </div>
+                </div>
+                <div style="text-align:center; margin-top: 4rem;">
+                    <button class="btn-primary" onclick="nextPhase('phase-envelope', 'phase-roadmap')">Walk Down Memory Lane 🌸</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHASE 4: THE JOURNEY ROADMAP (Animated Checkpoints) -->
+        <section id="phase-roadmap" class="hidden-phase">
+            <h2 class="roadmap-title">Everything You Are, Mom</h2>
+            <p class="roadmap-subtitle">Just a few of the million reasons...</p>
+            
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-item left reveal">
+                    <div class="timeline-dot">💪</div>
+                    <div class="timeline-content glass">
+                        <h3>Strongest Person</h3>
+                        <p>You carry the weight of the world with a smile, turning every hardship into a stepping stone for us.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item right reveal">
+                    <div class="timeline-dot">🌟</div>
+                    <div class="timeline-content glass">
+                        <h3>Our Guiding Star</h3>
+                        <p>In our darkest moments, your love shines bright and leads us safely home every single time.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item left reveal">
+                    <div class="timeline-dot">🤗</div>
+                    <div class="timeline-content glass">
+                        <h3>Warmest Embrace</h3>
+                        <p>No hug in the world compares to yours. It makes every fear disappear and every joy multiply.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item right reveal">
+                    <div class="timeline-dot">🍳</div>
+                    <div class="timeline-content glass">
+                        <h3>Best Chef Ever</h3>
+                        <p>Every meal you cook is filled with love and care. No restaurant can ever replicate the magic of your kitchen.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item left reveal">
+                    <div class="timeline-dot">📚</div>
+                    <div class="timeline-content glass">
+                        <h3>Our First Teacher</h3>
+                        <p>You taught us to walk, to speak, to dream—and to be good human beings above all else.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right reveal" style="margin-bottom: 0;">
+                    <div class="timeline-dot">👑</div>
+                    <div class="timeline-content glass">
+                        <h3>Our Queen</h3>
+                        <p>You reign over our hearts with grace, patience, and a love so unconditional it defies all logic.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align:center; margin-top: 6rem; position: relative; z-index: 10;">
+                <button class="btn-primary reveal" style="transform: scale(1.1);" onclick="nextPhase('phase-roadmap', 'phase-games')">Time For Some Fun! 🎮</button>
+            </div>
+        </section>
+
+        <!-- PHASE 5: GAMES SECTION -->
+        <section id="phase-games" class="hidden-phase">
+            <h2 class="section-title">Mom's Playtime</h2>
+            <p class="section-subtitle">Earn hearts by playing — then open your secret gifts!</p>
+            
+            <div class="glass-panel" id="game-container" style="position: relative;">
+                
+                <div class="game-header">
+                    <div class="game-title-wrap" style="display: flex; align-items: center; gap: 10px;">
+                        <h2 style="font-family: var(--font-cursive); font-size: 1.8rem; color: var(--rose-dark);">🎮 Play & Earn</h2>
+                        <button class="info-btn" onclick="showTutorial()" title="How to play">?</button>
+                    </div>
+                    <div class="game-stats">
+                        <div class="stat-box" id="score-box">
+                            <div class="stat-val" id="score-display">0</div>
+                            <div class="stat-label">Hearts</div>
+                        </div>
+                        <div class="stat-box gold-box" id="level-box">
+                            <div class="stat-val" id="level-display">1</div>
+                            <div class="stat-label">Level</div>
+                        </div>
+                        <div class="stat-box purple-box">
+                            <div class="stat-val" id="streak-display">0</div>
+                            <div class="stat-label">Streak</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="level-bar-wrap">
+                    <div class="level-bar-top">
+                        <span>Level <span id="lvl-txt">1</span></span>
+                        <span id="xp-txt">0 / 20 XP</span>
+                    </div>
+                    <div class="level-bar-bg">
+                        <div class="level-bar-fill" id="xp-bar" style="width:0%"></div>
+                    </div>
+                </div>
+
+                <div class="game-tabs">
+                    <button class="tab-btn active" onclick="switchGame('memory', this)">🧠 Memory Match</button>
+                    <button class="tab-btn" onclick="switchGame('word', this)">💌 Word of Love</button>
+                </div>
+
+                <!-- Game 1: Memory Match -->
+                <div id="game-memory" class="game-view active">
+                    <p style="text-align: center; color: var(--text-mid); margin-bottom: 1.5rem;">Match the pairs to earn hearts!</p>
+                    <div class="controls" style="text-align: center;">
+                        <button class="btn-outline" onclick="startMemory(4)">Easy (4×4)</button>
+                        <button class="btn-outline" onclick="startMemory(5)">Medium (5×4)</button>
+                        <button class="btn-outline" onclick="startMemory(6)">Hard (6×4)</button>
+                    </div>
+                    <p id="mem-status" style="color:var(--text-mid);font-size:0.9rem;text-align:center;margin-top:1rem;">Choose a difficulty to start!</p>
+                    <div id="memory-grid" class="mem-grid"></div>
+                </div>
+
+                <!-- Game 2: Word of Love -->
+                <div id="game-word" class="game-view hidden">
+                    <div class="word-progress" id="word-progress"></div>
+                    <div class="word-wrap" style="text-align: center;">
+                        <p id="word-clue" class="word-clue">Loading...</p>
+                        <p id="word-cat" class="word-cat"></p>
+                        <div id="word-blanks" class="word-blanks"></div>
+                        <div id="letter-choices" class="letter-choices"></div>
+                        <p id="word-feedback" class="word-feedback"></p>
+                        <div style="margin-top: 1rem;">
+                            <button id="word-next-btn" class="btn-outline hidden" onclick="nextWord()">Next Word ➜</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div style="text-align:center; margin-top: 4rem; position: relative; padding: 2rem;" id="vault-lock-container">
+                <div id="vault-lock" class="lock-inline">
+                    <h3 style="color: var(--rose-dark); font-family: var(--font-heading); margin-bottom: 0.5rem;">🔒 Vault Locked</h3>
+                    <p style="color: var(--text-mid);">Reach <strong>Level 3</strong> to unlock the Secret Gift Vault!</p>
+                </div>
+                <button id="vault-btn" class="btn-secondary" disabled onclick="nextPhase('phase-games', 'phase-gifts')" style="opacity: 0.5;">Go To The Gift Vault 🎁</button>
+            </div>
+        </section>
+
+        <!-- PHASE 6: GIFTS VAULT -->
+        <section id="phase-gifts" class="hidden-phase">
+            <div style="text-align:center; margin-bottom: 2rem;">
+                <h2 style="font-family: var(--font-heading); font-size: 3rem; color: white; text-shadow: 0 2px 10px rgba(0,0,0,0.5);">Your Secret Gifts</h2>
+                <p style="font-family: var(--font-cursive); font-size: 2rem; color: var(--gold-light);">Tap each box to reveal a hidden message</p>
+            </div>
+            
+            <div class="gifts-grid reveal" id="gifts-grid">
+                <!-- Gifts injected via JS -->
+            </div>
+            
+            <div style="text-align:center; margin-top: 5rem; padding-bottom: 3rem;">
+                <p style="font-family: var(--font-cursive); font-size: 3rem; color: white;">Happy Mother's Day!</p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- TOAST & MODAL -->
+    <div id="toast" class="toast"></div>
+    <div id="gift-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="modal-icon" id="modal-icon">🎁</span>
+            <h3 id="modal-title">Title</h3>
+            <p id="modal-text">Message</p>
+            <button class="btn-primary" onclick="closeModal()">Close 💖</button>
+        </div>
+    </div>
+
+    <!-- TUTORIAL MODAL -->
+    <div id="tutorial-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="modal-icon">ℹ️</span>
+            <h3 style="font-family: var(--font-heading); color: var(--rose); font-size: 1.8rem; margin-bottom: 1rem;">How To Play</h3>
+            <p style="color: var(--text-mid); line-height: 1.6; margin-bottom: 2rem; text-align: left;">
+                <strong>💖 Hearts:</strong> You earn Hearts by finding matches or completing words.<br><br>
+                <strong>🌟 Levels & XP:</strong> Every Heart gives you 1 XP. Get 20 XP to Level Up!<br><br>
+                <strong>🔥 Streak:</strong> Answer consecutively without mistakes to build your streak and earn bonus points!<br><br>
+                <strong>🎁 The Goal:</strong> Reach <strong>Level 3</strong> to unlock the Secret Gift Vault below!
+            </p>
+            <button class="btn-primary" onclick="closeTutorial()">Got it! 👍</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
